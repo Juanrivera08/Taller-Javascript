@@ -1,0 +1,13 @@
+const tareas = ["Estudiar", "Hacer ejercicios", "Leer"];
+
+const root = document.getElementById("root");
+
+const lista = document.createElement("ul");
+
+tareas.forEach(tarea => {
+  const item = document.createElement("li");
+  item.textContent = tarea;
+  lista.appendChild(item);
+});
+
+root.appendChild(lista);
