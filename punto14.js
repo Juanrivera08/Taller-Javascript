@@ -1,2 +1,4 @@
-export function sumar(a,b){return a+b;}
-export function restar(a,b){return a-b;}
+import {sumar,restar} from './math.js';
+
+console.log(sumar(3,2));
+console.log(restar(5,1));
